@@ -1,3 +1,17 @@
+- [Welcome](#welcome)
+  - [Application Categories](#application-categories)
+  - [Common Terms](#common-terms)
+  - [Resources](#resources)
+  - [Global UUID vs Local UUID](#global-uuid-vs-local-uuid)
+  - [Contributor workflow](#contributor-workflow)
+  - [App Catalog Deployment workflow](#app-catalog-deployment-workflow)
+  - [Converting apps to Experimental or Archived](#converting-apps-to-experimental-or-archived)
+    - [Conduct a litmus test for an application’s “health”](#conduct-a-litmus-test-for-an-applications-health)
+    - [The process to change an applications category](#the-process-to-change-an-applications-category)
+    - [Converting to Experimental](#converting-to-experimental)
+    - [Archiving an application](#archiving-an-application)
+
+
 # Welcome
 
 The New Relic One Catalog of applications are open source applications that are available to New Relic customers to use within the New Relic One Platform.  This WIKI outlines some of the technical nuisances of these applications for users and teams that need a deeper understanding of this open source ecosystem.
