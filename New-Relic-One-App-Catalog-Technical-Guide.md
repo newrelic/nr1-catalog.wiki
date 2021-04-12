@@ -64,7 +64,7 @@ Therefore when making global changes to the application in the Catalog in regard
 
 ## Contributor workflow
 
-Contributors who wish [contribute code](https://opensource.newrelic.com/contributing/) or content to applications in the App Catalog can do so by visiting an application's specific Github Repository. The easiest way to locate the repository for an application is by searching the project tag: `New Relic One Application` on [New Relic Open Source site](https://opensource.newrelic.com/explore-projects?tag=New%20Relic%20One%20Application).
+Contributors who wish [contribute code](https://opensource.newrelic.com/contributing/) or content to applications in the App Catalog can do so by visiting an application's specific Github Repository. The easiest way to locate the repository for an application is by searching the project tag: `New Relic One Application` on the [New Relic Open Source site](https://opensource.newrelic.com/explore-projects?tag=New%20Relic%20One%20Application).
 
 > When contributing to a project please be available for code review feedback and resolve that in a timely manner.
 
@@ -102,12 +102,12 @@ In some cases an app that is available in the NR1 App Catalog may no longer need
 4. Is there an app maintainer?  If so are they still able to contribute to the applications development?
 5. Is there a team that is willing to be a maintainer of the applications?
 
-After evaluating an application's activity a decision should be made if an application is even worth supporting or if it should be Archived or converted to Experimental
+After evaluating an application's activity a decision should be made if an application is even worth supporting or if it should be Archived or converted to Experimental.
 
 ### The process to change an applications category
 
   1. Obtain the Global [UUID](https://github.com/newrelic/nr1-catalog/blob/master/globals.json) for the application.
-  2. Make a `@hero` request in the `#help-NR1-Platform-Services` Slack Channel
+  2. Make a `@hero` request in the `#help-NR1-Platform-Services` Slack Channel.
   3. Request that all accounts are unsubscribed from the application.
   4. Provide the `Global UUID`
   5. Change the application [open source category](https://opensource.newrelic.com/oss-category/) banner in the source repository.
