@@ -7,6 +7,7 @@
   - [Global App Catalog Deployment workflow](#global-app-catalog-deployment-workflow)
   - [Converting apps to Experimental or Archived](#converting-apps-to-experimental-or-archived)
     - [Conduct a litmus test for an application’s “health”](#conduct-a-litmus-test-for-an-applications-health)
+    - [Analysis usage and decide](#analysis-usage-and-decide)
     - [The process to change an applications category](#the-process-to-change-an-applications-category)
     - [Converting to Experimental](#converting-to-experimental)
     - [Archiving an application](#archiving-an-application)
@@ -103,8 +104,8 @@ In some cases an app that is available in the NR1 App Catalog may no longer need
 4. Is there an app maintainer?  If so are they still able to contribute to the applications development?
 5. Is there a team that is willing to be a maintainer of the applications?
 
-### Analysis usage and decide 
-After evaluating an application's activity a decision should be made if an application is even worth supporting or if it should be Archived or converted to Experimental. 
+### Analysis usage and decide
+After evaluating an application's activity a decision should be made if an application is even worth supporting or if it should be Archived or converted to Experimental.
 
 In doing this analysis you can also decide if a warning message in the form of an application banner, or toast should be added to the application prior to the change of the application category. This would be necessary to warn users who need to be aware of the change to the application they use.
 
