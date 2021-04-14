@@ -115,7 +115,7 @@ In doing this analysis you can also decide if a warning message in the form of a
   2. Make a `@hero` request in the `#help-NR1-Platform-Services` Slack Channel.
   3. Request that all accounts are unsubscribed from the application.
   4. Provide the `Global UUID`
-  5. Change the application [open source category](https://opensource.newrelic.com/oss-category/) banner in the source repository.
+  5. Change the application [open source category](https://opensource.newrelic.com/oss-category/) [project banner](https://github.com/newrelic/opensource-website/wiki/Open-Source-Category-Snippets) in the source repository.
 
 
 ### Converting to Experimental
