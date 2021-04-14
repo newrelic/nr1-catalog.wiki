@@ -104,6 +104,8 @@ In some cases an app that is available in the NR1 App Catalog may no longer need
 4. Is there an app maintainer?  If so are they still able to contribute to the applications development?
 5. Is there a team that is willing to be a maintainer of the applications?
 
+`Note` You can use this [internal dashboard](https://staging.one.nr/0M8jqGb4Gwl) to construct some NRQL queries to analyze this data for a particular app.
+
 ### Analysis usage and decide
 After evaluating an application's activity a decision should be made if an application is even worth supporting or if it should be Archived or converted to Experimental.
 
