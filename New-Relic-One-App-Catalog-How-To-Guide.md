@@ -159,4 +159,4 @@ Applications that exist in the [Catalog](https://github.com/newrelic/nr1-catalog
 1. `git submodule deinit <path_to_submodule>`
 1. `git rm <path_to_submodule>`
 1. `git commit-m "Removed submodule"`
-1. `rm -rf .git/modules/<path_to_submodule>`
+1. `rm -rf /apps/<path_to_submodule>`
