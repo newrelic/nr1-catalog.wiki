@@ -5,12 +5,12 @@
   - [Global UUID vs Local UUID](#global-uuid-vs-local-uuid)
   - [Contributor workflow](#contributor-workflow)
   - [Global App Catalog Deployment workflow](#global-app-catalog-deployment-workflow)
-  - [Converting apps to Experimental or Archived](#converting-apps-to-experimental-or-archived)
-    - [Conduct a litmus test for an application’s “health”](#conduct-a-litmus-test-for-an-applications-health)
-    - [Analysis usage and decide](#analysis-usage-and-decide)
-    - [The process to change an applications category](#the-process-to-change-an-applications-category)
-    - [Converting to Experimental](#converting-to-experimental)
-    - [Archiving an application](#archiving-an-application)
+  - [Removing an App from the Nr1 Catalog](#removing-an-app-from-the-nr1-catalog)
+    - [1. Conduct a litmus test for an application’s “health”](#1-conduct-a-litmus-test-for-an-applications-health)
+    - [2. Analyze usage and decide](#2-analyze-usage-and-decide)
+    - [3. Removal from the Catalog](#3-removal-from-the-catalog)
+    - [4. Converting to Experimental](#4-converting-to-experimental)
+    - [5. Archiving an application](#5-archiving-an-application)
 
 
 # Welcome
@@ -83,13 +83,13 @@ Contributors who wish [contribute code](https://opensource.newrelic.com/contribu
 6. Make a `@hero` request in the `#help-NR1-Platform-Services` Slack channel with the app/s you’d like updated in Staging and EU, their versions, and their `Global UUIDs`
 7. When completed, you've successfully updated all apps in all environments!
 
-## Converting apps to Experimental or Archived
+## Removing an App from the Nr1 Catalog
 
-> In order to change an application's category you'll will need to be an employee of New Relic.
+> To remove an application from the Catalog you'll also need to change an application's category.  In order to make these changes you will need to be an employee of New Relic.
 
 In some cases an app that is available in the NR1 App Catalog may no longer need to exist in the Catalog. Before removing it from the Catalog you will have to consider the following:
 
-### Conduct a litmus test for an application’s “health”
+### 1. Conduct a litmus test for an application’s “health”
 
 1. Is an application even being used? Or is the usage low enough where it no longer makes sense to keep the repository open to the public.
 2. Does the applications repository have recent activity in the form of:
@@ -106,21 +106,31 @@ In some cases an app that is available in the NR1 App Catalog may no longer need
 
 > You can use this [internal dashboard](https://staging.one.nr/0M8jqGb4Gwl) to construct some NRQL queries to analyze this data for a particular app.
 
-### Analysis usage and decide
+### 2. Analyze usage and decide
+
 After evaluating an application's activity a decision should be made if an application is even worth supporting or if it should be Archived or converted to Experimental.
 
 In doing this analysis you can also decide if a warning message in the form of an application banner, or toast should be added to the application prior to the change of the application category. This would be necessary to warn users who need to be aware of the change to the application they use.
 
-### The process to change an applications category
+### 3. Removal from the Catalog
+
+> You'll need to make a request to remove the application from the Catalog.
 
   1. Obtain the Global [UUID](https://github.com/newrelic/nr1-catalog/blob/master/globals.json) for the application.
   2. Make a `@hero` request in the `#help-NR1-Platform-Services` Slack Channel.
   3. Request that all accounts are unsubscribed from the application.
   4. Provide the `Global UUID`
-  5. Change the application [open source category](https://opensource.newrelic.com/oss-category/) [project banner](https://github.com/newrelic/opensource-website/wiki/Open-Source-Category-Snippets) in the source repository.
+  5. Ask that the application is removed from the Catalog.
+
+**Example Message**
+
+@hero could you confirm if there are any customer accounts subscribed to this app? `App name` `global UUID` IF so, can you manually (ie. go into the database) unsubscribe those accounts? AND THEN remove this from the app catalog?
 
 
-### Converting to Experimental
+### 4. Converting to Experimental
+
+You will need to change the application [open source category](https://opensource.newrelic.com/oss-category/) [project banner](https://github.com/newrelic/opensource-website/wiki/Open-Source-Category-Snippets) in the source repository.
+
 
 An [Experimental Application](https://opensource.newrelic.com/oss-category/) solves an interesting problem but does not yet have an active maintainer(s). The project is being developed in the open for the purpose of feedback on a new feature or function.
 
@@ -129,7 +139,9 @@ An [Experimental Application](https://opensource.newrelic.com/oss-category/) sol
 - You will be removing the app from the Nr1 Catalog and the source code will need to maintained by the community.
 - Issue triage, PR reviews and other maintainer responsibilities will be handled by the community.
 
-### Archiving an application
+### 5. Archiving an application
+
+You will need to change the application [open source category](https://opensource.newrelic.com/oss-category/) [project banner](https://github.com/newrelic/opensource-website/wiki/Open-Source-Category-Snippets) in the source repository
 
 An [Archived Application](https://opensource.newrelic.com/oss-category/) is one that has read-only source code. There is neither a maintainer team, active development nor support.
 
