@@ -156,6 +156,8 @@ An [Archived Application](https://opensource.newrelic.com/oss-category/) is one 
 
 Applications that exist in the [Catalog](https://github.com/newrelic/nr1-catalog/tree/master/apps) are made available via GIT sub modules. In order to remove these sub modules from the Catalog you will need to do the following:
 
+[Example PR](https://github.com/newrelic/nr1-catalog/pull/233)
+
 1. `git submodule deinit <path_to_submodule>`
 1. `git rm <path_to_submodule>`
 1. `git commit-m "Removed submodule"`
