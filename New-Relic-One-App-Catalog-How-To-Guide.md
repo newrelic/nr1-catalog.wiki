@@ -11,6 +11,7 @@
     - [3. Removal from the Catalog](#3-removal-from-the-catalog)
     - [4. Converting to Experimental](#4-converting-to-experimental)
     - [5. Archiving an application](#5-archiving-an-application)
+    - [6. Removal of Sub Modules from The Catalog](#6-removal-of-sub-modules-from-the-catalog)
 
 
 # Welcome
@@ -150,3 +151,15 @@ An [Archived Application](https://opensource.newrelic.com/oss-category/) is one 
 - You will be removing the app from the Nr1 Catalog and the source code will no longer be maintained.
 - Issues triage, PR reviews and other maintainer responsibilities will no longer occur.
 - Active development will no longer occur on the application.
+
+### 6. Removal of Sub Modules from The Catalog
+
+Applications that exist in the [Catalog](https://github.com/newrelic/nr1-catalog/tree/master/apps) are made available via GIT sub modules. In order to remove these sub modules from the Catalog you will need to do the following:
+
+1. Delete the relevant section from the `.gitmodules` file.
+2. Stage the `.gitmodules` changes with `git add .gitmodules`
+3. Delete the relevant section from `.git/config`.
+4. Run `git rm --cached path_to_submodule` with no trailing slash.
+5. Run `rm -rf .git/modules/path_to_submodule` with no trailing slash.
+6. Commit `git commit -m "chore removed submodule"`
+7. Delete the now untracked submodule files `rm -rf path_to_submodule`
