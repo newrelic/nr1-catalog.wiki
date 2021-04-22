@@ -160,7 +160,7 @@ Applications that exist in the [Catalog](https://github.com/newrelic/nr1-catalog
 
 [Example PR](https://github.com/newrelic/nr1-catalog/pull/233)
 
+1. `get submodule update --init --recursive`
 1. `git submodule deinit <path_to_submodule>`
 1. `git rm <path_to_submodule>`
-1. `git commit-m "Removed submodule"`
-1. `rm -rf /apps/<path_to_submodule>`
+1. `git commit -m "Removed submodule"`
