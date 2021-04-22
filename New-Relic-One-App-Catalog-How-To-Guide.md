@@ -146,7 +146,7 @@ You will need to change the application [open source category](https://opensourc
 
 An [Archived Application](https://opensource.newrelic.com/oss-category/) is one that has read-only source code. There is neither a maintainer team, active development nor support.
 
-You will also need to officially archive the repository in Github. That can be done by following [Archiving repositories guide](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/archiving-repositories).
+You will also need to officially archive the repository in Github. That can be done by following the [Archiving repositories guide](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/archiving-repositories).
 
 **By changing an application from Catalog to Archived:**
 
