@@ -77,7 +77,7 @@ Contributors who wish [contribute code](https://opensource.newrelic.com/contribu
 > In order to deploy to the Global New Relic One Catalog you'll will need to be an employee of New Relic.
 
 1. Make sure the app version has been updated in the `package.json` either manually or via conventional commits.
-2. Use the `NR1 catalog manager` application to add or update the application. This will trigger a PR in [NR1 Catalog Repository](https://github.com/newrelic/nr1-catalog).
+2. Use the [NR1 catalog manager](https://staging-one.newrelic.com/launcher/34686dba-b49f-4fcd-96ef-064f1912f3cc.nr1-catalog-manager-launcher?platform[timeRange][duration]=1800000&platform[$isFallbackTimeRange]=true&pane=eyJuZXJkbGV0SWQiOiIzNDY4NmRiYS1iNDlmLTRmY2QtOTZlZi0wNjRmMTkxMmYzY2MubnIxLWNhdGFsb2ctbWFuYWdlci1uZXJkbGV0In0=) nerdpack in the staging account to add or update the application. This will trigger a PR in [NR1 Catalog Repository](https://github.com/newrelic/nr1-catalog).
 3. Review the PR with New Relic App Catalog maintainers.
 4. Merge the change to trigger a publish/deploy to Production.
 5. If successful, the application will updated automatically for the US Production environment.
