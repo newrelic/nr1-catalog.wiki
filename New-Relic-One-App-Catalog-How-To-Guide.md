@@ -105,7 +105,7 @@ In some cases an app that is available in the NR1 App Catalog may no longer need
 4. Is there an app maintainer?  If so are they still able to contribute to the applications development?
 5. Is there a team that is willing to be a maintainer of the applications?
 
-> You can use this [internal dashboard](https://staging.one.nr/0M8jqGb4Gwl) to construct some NRQL queries to analyze this data for a particular app.
+> You can use this [internal dashboard](https://staging.one.nr/0M8jqGb4Gwl) to construct some NRQL queries to analyze this data for a particular app. Please note that the name of the nerdpack application you want to query with can be found in the `displayName` field in the `nr1.json` file.
 
 ### 2. Analyze usage and decide
 
