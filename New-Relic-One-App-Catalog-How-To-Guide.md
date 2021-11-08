@@ -118,11 +118,10 @@ In doing this analysis you can also decide if a warning message in the form of a
 > You'll need to make a request to remove the application from the Catalog.
 
   1. Obtain the Global [UUID](https://github.com/newrelic/nr1-catalog/blob/master/globals.json) for the application.
-  2. Make a `@hero` request in the `#help-NR1-Platform-Services` Slack Channel.
-  3. Request that all accounts are unsubscribed from the application.
-  4. Provide the `Global UUID`
-  5. Run the subscriptionModel mutation ([nerd life post](https://nerdlife.datanerd.us/new-relic/improving-nerdpack-access-controls-global-and-allowed-subscriptions-0f0270d2-3ff9-41f7-8e14-b9ecbfd2ca9b)) and change it to OWNER_AND_ALLOWED via the production endpoint, this will remove it from the catalog and disable the ability to subscribe to the app for anyone not on the 3rd party global app accounts. There is no need to do this for the staging or eu endpoints as the state of the production version dictates the other two. Once this is done the app is effectively “gone”. The next step is simply cleanup 
-  6. Use the nr1 cli to undeploy the nerdpack under the Nr1-Apps (production) account. Platform services will need to undeploy it from staging and eu
+  2. Run the subscriptionModel mutation ([nerd life post](https://nerdlife.datanerd.us/new-relic/improving-nerdpack-access-controls-global-and-allowed-subscriptions-0f0270d2-3ff9-41f7-8e14-b9ecbfd2ca9b)) and change it to OWNER_AND_ALLOWED via the production endpoint, this will remove it from the catalog and disable the ability to subscribe to the app for anyone not on the 3rd party global app accounts. There is no need to do this for the staging or eu endpoints as the state of the production version dictates the other two. Once this is done the app is effectively “gone”. The next steps are simply cleanup 
+  3. Use the nr1 cli to undeploy the nerdpack under the Nr1-Apps (production) account. Platform services will need to undeploy it from staging and eu
+  4. Make a `@hero` request in the `#help-NR1-Platform-Services` Slack Channel.
+  5. Request that all accounts are unsubscribed from the application (provide the `Global UUID`)
 
 **Example Message**
 
