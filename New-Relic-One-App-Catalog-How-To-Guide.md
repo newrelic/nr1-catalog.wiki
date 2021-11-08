@@ -121,11 +121,12 @@ In doing this analysis you can also decide if a warning message in the form of a
   2. Make a `@hero` request in the `#help-NR1-Platform-Services` Slack Channel.
   3. Request that all accounts are unsubscribed from the application.
   4. Provide the `Global UUID`
-  5. Ask that the application is removed from the Catalog.
+  5. Run the subscriptionModel mutation ([nerd life post](https://nerdlife.datanerd.us/new-relic/improving-nerdpack-access-controls-global-and-allowed-subscriptions-0f0270d2-3ff9-41f7-8e14-b9ecbfd2ca9b)) and change it to OWNER_AND_ALLOWED via the production endpoint, this will remove it from the catalog and disable the ability to subscribe to the app for anyone not on the 3rd party global app accounts. There is no need to do this for the staging or eu endpoints as the state of the production version dictates the other two. Once this is done the app is effectively “gone”. The next step is simply cleanup 
+  6. Use the nr1 cli to undeploy the nerdpack under the Nr1-Apps (production) account. Platform services will need to undeploy it from staging and eu
 
 **Example Message**
 
-@hero could you confirm if there are any customer accounts subscribed to this app? `App name` `global UUID` IF so, can you manually (ie. go into the database) unsubscribe those accounts? AND THEN remove this from the app catalog?
+@hero could you confirm if there are any customer accounts subscribed to this app? `App name` `global UUID` If so, can you manually (ie. go into the database) unsubscribe those accounts? Could you also undeploy it in staging and eu?
 
 
 ### 4. Converting to Experimental
