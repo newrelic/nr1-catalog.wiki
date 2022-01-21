@@ -163,4 +163,4 @@ Applications that exist in the [Catalog](https://github.com/newrelic/nr1-catalog
 1. `git submodule update --init --recursive`
 1. `git submodule deinit <path_to_submodule>`
 1. `git rm <path_to_submodule>`
-1. `git commit -m "Removed submodule"`
+1. `git commit -m "chore: removed submodule"`
